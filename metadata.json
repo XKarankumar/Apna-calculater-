@@ -1,0 +1,6 @@
+{
+  "name": "Custom Hisab Calculator",
+  "description": "Offline-first monochrome business calculator and customer Udhaar/Jama ledger app by Hardik Kumar with 10 calculators, custom weight and volume unit conversions, Room persistence, audit logs, real Android SMS alerts, and PDF/CSV/Excel exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

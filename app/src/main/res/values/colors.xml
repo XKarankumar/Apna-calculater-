@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mono_black">#FF0A0A0A</color>
+    <color name="mono_charcoal">#FF171717</color>
+    <color name="mono_dark_grey">#FF262626</color>
+    <color name="mono_slate">#FF525252</color>
+    <color name="mono_muted">#FF737373</color>
+    <color name="mono_border">#FFE5E5E5</color>
+    <color name="mono_background">#FFF7F7F7</color>
+    <color name="mono_white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Custom Hisab Calculator</string>
+    <string name="brand_wordmark">CUSTOM HISAB</string>
+    <string name="brand_full_title">CUSTOM HISAB CALCULATOR</string>
+    <string name="brand_owner">Hardik Kumar</string>
+    <string name="app_version_label">1.0.0</string>
+    <string name="currency_symbol">₹</string>
+    <string name="currency_code">INR</string>
+
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_sms">Send SMS</string>
+    <string name="cd_lock">App lock</string>
+    <string name="cd_language">Switch language</string>
+    <string name="cd_history">History</string>
+    <string name="cd_calculator_icon">Calculator module icon</string>
+    <string name="cd_empty_state">Empty state illustration</string>
+</resources>
